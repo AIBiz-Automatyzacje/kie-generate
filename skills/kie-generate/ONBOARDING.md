@@ -77,7 +77,7 @@ Aby zdobyć klucz Kie.ai:
 
 1. Wejdź na https://kie.ai → Sign up (email + hasło)
 2. Dashboard → API Keys → Create API Key
-3. Doładuj konto minimum ~$5 (Nano Banana 2 ≈ $0.01-0.04 za obrazek)
+3. Doładuj konto minimum ~$5 (Nano Banana 3 ≈ $0.02-0.045 za obrazek)
 4. Otwórz .env w swoim edytorze i dodaj linię (wklej klucz po znaku =):
 
    KIE_API_KEY=sk-xxxxxxxxxxxx

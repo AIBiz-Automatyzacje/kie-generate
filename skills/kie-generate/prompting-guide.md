@@ -1,6 +1,6 @@
 # Kie.ai Prompting Guide
 
-Zasady tworzenia skutecznych promptów dla Nano Banana Pro.
+Zasady tworzenia skutecznych promptów do grafik (domyślny model: Nano Banana 3; te same zasady działają dla GPT Image 2.5).
 
 ---
 

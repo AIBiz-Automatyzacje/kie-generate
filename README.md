@@ -2,7 +2,7 @@
 
 Skill dla Claude Code do generowania grafik i wideo AI przez [Kie.ai](https://kie.ai).
 
-- **Grafiki** (GPT Image 2.5 Sunburst domyślnie, GPT Image 2.5 Flare jako szybszy wariant, Nano Banana 2 / Nano Banana Pro) — generowanie od zera, edycja, kompozycja, usuwanie tła
+- **Grafiki** (Nano Banana 3 domyślnie, na życzenie GPT Image 2.5 Sunburst, GPT Image 2.5 Flare, Nano Banana 2 / Nano Banana Pro) — generowanie od zera, edycja, kompozycja, usuwanie tła
 - **Odzysk po przerwaniu** — `--task-file` zapisuje id zadania przed odpytywaniem, komenda `recover` ściąga gotowy wynik bez płacenia drugi raz
 - **Wideo** (Kling 3.0 / Seedance 2.0 / Seedance 2.5 / MiniMax H3) — text-to-video, image-to-video z klatką początkową i końcową, seamless loopy
 
@@ -28,7 +28,7 @@ Claude przeprowadzi Cię przez onboarding — sprawdzi Pythona, zainstaluje zale
 
 ### Klucze API (potrzebne podczas onboardingu)
 
-- **Kie.ai** → [kie.ai](https://kie.ai) → Dashboard → API Keys. Doładuj konto (~$5, obrazek ≈ $0.01–0.04). Wideo jest dużo droższe — klip 5 s w jakości standard ≈ 135 kredytów
+- **Kie.ai** → [kie.ai](https://kie.ai) → Dashboard → API Keys. Doładuj konto (~$5, obrazek w Nano Banana 3 ≈ $0.02–0.045). Wideo jest dużo droższe — klip 5 s w jakości standard ≈ 135 kredytów
 - **ImgBB** → [imgbb.com](https://imgbb.com) + [api.imgbb.com](https://api.imgbb.com) → darmowy, bez karty. Potrzebny do trybów `edit` / `compose` / `remove-bg`. Wideo go NIE wymaga (obrazy wejściowe idą przez magazyn kie.ai)
 
 Klucze zapisują się w `.env` w root Twojego workspace'u.
