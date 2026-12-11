@@ -93,9 +93,9 @@ Zapisz plik. Daj znać jak skończysz — sprawdzę czy klucz jest na miejscu.
 
 ### 5. `IMGBB_API_KEY`
 
-Najpierw zapytaj, czy user chce używać `edit`, `compose` albo
-`remove-bg`. Jeśli potrzebuje tylko `generate` i wideo → pomiń cały krok;
-te tryby nie wymagają ImgBB.
+Najpierw zapytaj, czy user chce pracować na gotowych obrazach: `edit`, `compose`,
+`remove-bg`, `layers`, `segment` albo `upscale`. Jeśli potrzebuje tylko `generate`
+i wideo → pomiń cały krok; te tryby nie wymagają ImgBB.
 
 **Check:**
 ```bash
@@ -106,7 +106,7 @@ grep -qE "^IMGBB_API_KEY=.+" .env && echo "SET" || echo "MISSING"
 - Jeśli MISSING → **wyświetl userowi:**
 
 ```
-ImgBB to darmowy hosting do referencyjnych obrazków (dla edit/compose/remove-bg).
+ImgBB to darmowy hosting do referencyjnych obrazków (potrzebny w trybach z obrazem wejściowym).
 Bez karty, bez konfiguracji, 2 minuty setupu.
 
 1. Wejdź na https://imgbb.com → Sign up (email + hasło)

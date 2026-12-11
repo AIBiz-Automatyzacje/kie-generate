@@ -3,6 +3,7 @@
 Skill dla Claude Code do generowania grafik i wideo AI przez [Kie.ai](https://kie.ai).
 
 - **Grafiki** (Nano Banana 3 domyślnie, na życzenie GPT Image 2.5 Sunburst, GPT Image 2.5 Flare, Nano Banana 2 / Nano Banana Pro) — generowanie od zera, edycja, kompozycja, usuwanie tła
+- **Nano Banana 3 na gotowych grafikach** — zmiana jednego miejsca (maska), wycinanie obiektów do przezroczystych PNG, rozbicie na warstwy, powiększanie do 8K, grafika na podstawie filmu z YouTube, przezroczyste tło
 - **Odzysk po przerwaniu** — `--task-file` zapisuje id zadania przed odpytywaniem, komenda `recover` ściąga gotowy wynik bez płacenia drugi raz
 - **Wideo** (Kling 3.0 / Seedance 2.0 / Seedance 2.5 / MiniMax H3) — text-to-video, image-to-video z klatką początkową i końcową, seamless loopy
 
@@ -28,8 +29,8 @@ Claude przeprowadzi Cię przez onboarding — sprawdzi Pythona, zainstaluje zale
 
 ### Klucze API (potrzebne podczas onboardingu)
 
-- **Kie.ai** → [kie.ai](https://kie.ai) → Dashboard → API Keys. Doładuj konto (~$5, obrazek w Nano Banana 3 ≈ $0.02–0.045). Wideo jest dużo droższe — klip 5 s w jakości standard ≈ 135 kredytów
-- **ImgBB** → [imgbb.com](https://imgbb.com) + [api.imgbb.com](https://api.imgbb.com) → darmowy, bez karty. Potrzebny do trybów `edit` / `compose` / `remove-bg`. Wideo go NIE wymaga (obrazy wejściowe idą przez magazyn kie.ai)
+- **Kie.ai** → [kie.ai](https://kie.ai) → Dashboard → API Keys. Doładuj konto (~$5, obrazek w Nano Banana 3 ≈ $0.02–0.09 zależnie od rozdzielczości). Wideo jest dużo droższe — klip 5 s w jakości standard ≈ 135 kredytów
+- **ImgBB** → [imgbb.com](https://imgbb.com) + [api.imgbb.com](https://api.imgbb.com) → darmowy, bez karty. Potrzebny do trybów z obrazem wejściowym (`edit`, `compose`, `remove-bg`, `layers`, `segment`, `upscale`). Wideo go NIE wymaga (obrazy wejściowe idą przez magazyn kie.ai)
 
 Klucze zapisują się w `.env` w root Twojego workspace'u.
 
@@ -43,6 +44,14 @@ wygeneruj grafikę z napisem "Hello World" na ciemnym tle, format 16:9
 
 ```
 usuń tło z tego obrazka
+```
+
+```
+zmień datę na plakietce na 17 grudnia, resztę zostaw bez zmian
+```
+
+```
+wytnij osobę z tego zdjęcia na przezroczyste tło
 ```
 
 ```
